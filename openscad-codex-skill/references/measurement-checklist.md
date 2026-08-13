@@ -54,4 +54,3 @@ drop = horizontal run × tan(angle)
 ```
 
 Treat formulas as derived dimensions and retain their measured inputs in `config.scad`.
-

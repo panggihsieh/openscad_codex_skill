@@ -130,4 +130,3 @@ Report:
 - render and geometry-check results;
 - the next most valuable measurement;
 - links to updated SCAD, previews, and STL artifacts.
-

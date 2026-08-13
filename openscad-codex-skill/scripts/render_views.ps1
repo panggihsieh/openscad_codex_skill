@@ -45,4 +45,3 @@ foreach ($view in $views.GetEnumerator()) {
 
 Get-ChildItem -LiteralPath $output -Filter "*.png" |
     Select-Object Name, Length, FullName
-
