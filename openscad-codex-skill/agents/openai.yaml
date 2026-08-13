@@ -1,0 +1,13 @@
+interface:
+  display_name: "OpenSCAD Photo Modeling"
+  short_description: "Turn measured photos into verified parametric OpenSCAD models"
+  default_prompt: "Use $openscad-codex-skill to decompose these reference photos and dimensions into an iteratively verified OpenSCAD model."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "openscad"
+      description: "Render OpenSCAD PNG previews and export STL geometry"
+
+policy:
+  allow_implicit_invocation: true
